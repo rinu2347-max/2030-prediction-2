@@ -8,7 +8,8 @@ ENTRY = 'By 2030, my fridge will judge my life choices out loud, and honestly, i
 
 
 def main() -> None:
-    """Print the entry and save it for the grader."""
+    """Print the one-line entry and save it for the grader."""
+    assert "\n" not in ENTRY
     print(ENTRY)
     output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     output_dir.mkdir(parents=True, exist_ok=True)
