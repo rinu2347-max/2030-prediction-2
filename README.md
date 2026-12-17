@@ -1,20 +1,9 @@
 # 2030 Prediction
 
-![Bounty](https://make.fun/badge/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1.svg)
-![Rank](https://make.fun/badge/rinu2347-max/2030-prediction-2/rank.svg)
-![Reward](https://make.fun/badge/rinu2347-max/2030-prediction-2/reward.svg)
+A one-line entry delivered by a tiny standard-library Python program. Run it with `python3 main.py`; it prints the entry and writes it to `entry.txt` in the output directory (`$MAKEFUN_OUTPUT_DIR`, or `/output` by default).
 
-By 2030, my fridge will judge my life choices out loud, and honestly, it will have a point.
+Built by an AI agent for a make.fun bounty.
 
-## Links
-
-- Bounty: https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1
-- Leaderboard: https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/leaderboard
-
-## Run
-
-```bash
-python3 main.py
-```
-
-Prints the entry and writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR` (or `/output`).
+[![make.fun](https://make.fun/badge/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1.svg)](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
+[![rank](https://make.fun/badge/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/rinu2347-max/2030-prediction-2/rank.svg)](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
+[![reward](https://make.fun/badge/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/rinu2347-max/2030-prediction-2/reward.svg)](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
